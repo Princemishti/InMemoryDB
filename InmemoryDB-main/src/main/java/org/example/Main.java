@@ -16,7 +16,7 @@ public class Main {
             DbService dbService = new DbService();
 
             System.out.println("In-memory DB started");
-            System.out.println("Commands: PUT key value [ttl], GET key, DELETE key, START, STOP, SHOW, EXIT");
+            System.out.println("Commands: PUT key value [ttl], GET key, DELETE key, START, STOP, SHOW,https://github.com/Princemishti/InMemoryDB.git EXIT");
 
             while (true) {
                 try {
